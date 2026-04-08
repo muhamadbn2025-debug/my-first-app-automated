@@ -1,0 +1,21 @@
+{
+  "name": "my-first-app-automated",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhamadbn2025-debug/my-first-app-automated.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/muhamadbn2025-debug/my-first-app-automated/issues"
+  },
+  "homepage": "https://github.com/muhamadbn2025-debug/my-first-app-automated#readme"
+}
