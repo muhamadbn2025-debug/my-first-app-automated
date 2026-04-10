@@ -2,9 +2,10 @@
   "name": "my-first-app-automated",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
   },
   "repository": {
     "type": "git",
@@ -17,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/muhamadbn2025-debug/my-first-app-automated/issues"
   },
-  "homepage": "https://github.com/muhamadbn2025-debug/my-first-app-automated#readme"
+  "homepage": "https://github.com/muhamadbn2025-debug/my-first-app-automated#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
